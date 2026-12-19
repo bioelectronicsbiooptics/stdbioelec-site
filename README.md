@@ -14,6 +14,8 @@ GitHub Pages site for `stdbioelec.com`.
 - `papers/electric-field-guided-dna-storage.html`: visual explainer copied from the local Science Advance folder
 - `papers/dna-data-ink-digital-preservation.html`: ACS Nano DNA data ink visual explainer
 - `papers/enzyme-free-dna-ligation-mirna.html`: Cell Reports Physical Science miRNA ligation visual explainer
+- `papers/machine-readable-nucleic-acid-arrays.html`, `papers/selective-on-chip-dna-synthesis-ef-pcr.html`, `papers/xeno-nucleic-acids-xnas-review.html`: 2026 paper detail pages (citation_* meta, ScholarlyArticle JSON-LD)
+- `sitemap.xml`, `robots.txt`, `llms.txt`: search / AI-crawler (GEO) files; update `sitemap.xml` when adding pages
 - `assets/STDbio.png`, `assets/BEBO.png`: original lab logos
 - `assets/STDbio-web.png`, `assets/BEBO-web.png`: web-sized logo assets
 - `SOCIAL_SETUP.md`: X / social account setup notes

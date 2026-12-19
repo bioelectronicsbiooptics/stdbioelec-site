@@ -1,0 +1,41 @@
+# STD Bioelectronics & Bio Optics Lab
+
+> Research website of the STD Bioelectronics & Bio Optics Lab (PI: Youngjun Song), Incheon National University, Korea. Research topics: DNA data storage, electric-field-guided DNA synthesis and hybridization, DNA biochips, bioelectronics, dielectrophoresis, carbon nanotube / liquid-metal electronics and bio-optics.
+
+Pages are available in Korean (default) and English. Publication data is sourced from Google Scholar and each entry links to its DOI.
+
+## Key pages
+
+- [Home (Korean)](https://stdbioelec.com/): lab overview and featured papers
+- [Home (English)](https://stdbioelec.com/index-en.html): lab overview and featured papers
+- [Publications (English)](https://stdbioelec.com/publications.html): year-grouped list with DOI and Google Scholar links
+- [Publications (Korean)](https://stdbioelec.com/publications-ko.html): 연도별 논문 목록
+- [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=NqwCwVcAAAAJ&view_op=list_works&sortby=pubdate)
+- [Sitemap](https://stdbioelec.com/sitemap.xml)
+
+## Paper detail pages
+
+- [Electric field–guided random-access DNA data storage](https://stdbioelec.com/papers/electric-field-guided-dna-storage.html): Science Advances 12 (23), eaee4328, 2026; DOI https://doi.org/10.1126/sciadv.aee4328
+- [Machine-readable nucleic acid arrays through electrostatic surface patterning](https://stdbioelec.com/papers/machine-readable-nucleic-acid-arrays.html): Physica Scripta 101 (21), 215007, 2026; DOI https://doi.org/10.1088/1402-4896/ae648a
+- [Selective on-chip DNA synthesis using electric field-assisted PCR](https://stdbioelec.com/papers/selective-on-chip-dna-synthesis-ef-pcr.html): Lab on a Chip 26 (10), 3202-3212, 2026; DOI https://doi.org/10.1039/d5lc01200g
+- [Xeno nucleic acids (XNAs): advances in synthesis, diagnostics, and therapeutics](https://stdbioelec.com/papers/xeno-nucleic-acids-xnas-review.html): Bioorganic Chemistry, 110000, 2026; DOI https://doi.org/10.1016/j.bioorg.2026.110000
+- [High-Data-Density, High-Decoding-Speed, and High-Decoding-Accuracy DNA Data Ink for Digital Preservation](https://stdbioelec.com/papers/dna-data-ink-digital-preservation.html): ACS nano 20 (4), 3444-3460, 2026; DOI https://doi.org/10.1021/acsnano.5c13665
+- [Enzyme-free chemical DNA ligation via amine-crosslinker-mediated DNA assembly for miRNA detection](https://stdbioelec.com/papers/enzyme-free-dna-ligation-mirna.html): Cell Reports Physical Science 6 (10), 2025; DOI https://doi.org/10.1016/j.xcrp.2025.102867
+
+## Recent publications (2025-2026, from Google Scholar)
+
+- Electric field–guided random-access DNA data storage — D Lim, T Kang, W Lee, Z Haider, S Noh, M Yu, X Huang, HS Eun, Y Song. Science Advances 12 (23), eaee4328, 2026. https://doi.org/10.1126/sciadv.aee4328
+- Machine-readable nucleic acid arrays through electrostatic surface patterning — T Kang, W Lee, Z Haider, D Lim, Y Song. Physica Scripta 101 (21), 215007, 2026. https://doi.org/10.1088/1402-4896/ae648a
+- Selective on-chip DNA synthesis using electric field-assisted PCR — D Lim, Y Song. Lab on a Chip 26 (10), 3202-3212, 2026. https://doi.org/10.1039/d5lc01200g
+- Xeno nucleic acids (XNAs): advances in synthesis, diagnostics, and therapeutics — W Lee, T Kang, M Yu, Z Haider, D Lim, Y Song. Bioorganic Chemistry, 110000, 2026. https://doi.org/10.1016/j.bioorg.2026.110000
+- High ratio carbon nanotube-carboxymethyl cellulose composite grid for Joule heating device — W Lee, D Lim, T Kang, C Lee, S Noh, HS Eun, JW Lee, Y Song. Advanced Composite Materials 35 (2), 285-299, 2026. https://doi.org/10.1080/09243046.2025.2511361
+- High-Data-Density, High-Decoding-Speed, and High-Decoding-Accuracy DNA Data Ink for Digital Preservation — T Kang, D Lim, W Lee, J Kim, X Huang, J Kim, Y Song. ACS nano 20 (4), 3444-3460, 2026. https://doi.org/10.1021/acsnano.5c13665
+- Enzyme-free chemical DNA ligation via amine-crosslinker-mediated DNA assembly for miRNA detection — D Lim, Z Haider, H Lim, W Lee, T Kang, HS Eun, J Kim, Y Song. Cell Reports Physical Science 6 (10), 2025. https://doi.org/10.1016/j.xcrp.2025.102867
+- Polymerase elongation onto patterned DNA for random accessed DNA data storage — T Kang, D Lim, W Lee, Y Song. BioChip Journal 19 (3), 636-648, 2025. https://doi.org/10.1007/s13206-025-00214-1
+- Elastic conductive CNT/Ecoflex nanocomposites for tactile sensing — W Lee, CH Lee, T Kang, Y Song. Soft Materials 23 (1-2), 45-54, 2025. https://doi.org/10.1080/1539445x.2025.2551490
+- Amine-to-amine deoxyribonucleic acid conjugation process on gold surfaces for electric field-assisted hybridization — D Lim, S Noh, T Kang, N Nergui, HS Eun, Y Song. Langmuir 41 (10), 7008-7015, 2025. https://doi.org/10.1021/acs.langmuir.4c05258
+
+## Optional
+
+- [Class: LLM from Scratch](https://stdbioelec.com/class.html): study notes for a course
+- [수업 (Korean)](https://stdbioelec.com/class-ko.html)
