@@ -11,6 +11,7 @@ Pages are available in Korean (default) and English. Publication data is sourced
 - [Publications (English)](https://stdbioelec.com/publications.html): year-grouped list with DOI and Google Scholar links
 - [Publications (Korean)](https://stdbioelec.com/publications-ko.html): 연도별 논문 목록
 - [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=NqwCwVcAAAAJ&view_op=list_works&sortby=pubdate)
+- [ORCID — Youngjun Song](https://orcid.org/0000-0001-9423-6169)
 - [Sitemap](https://stdbioelec.com/sitemap.xml)
 
 ## Paper detail pages
